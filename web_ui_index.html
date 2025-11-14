@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hangman (Web)</title>
+  <link rel="stylesheet" href="web_ui_style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Hangman</h1>
+      <div id="status">
+        <span id="difficulty">Difficulty: -</span>
+        <span id="message"></span>
+        <span id="remaining"></span>
+      </div>
+    </header>
+
+    <main>
+      <section id="left">
+        <canvas id="gallows" width="360" height="360"></canvas>
+      </section>
+
+      <section id="right">
+        <div id="word-area"></div>
+        <div id="wrong-letters"></div>
+      </section>
+    </main>
+
+    <section id="keyboard"></section>
+
+    <div id="title-screen" class="overlay">
+      <div class="panel">
+        <h2>Pick a difficulty</h2>
+        <div class="diff-buttons">
+          <button class="diff" data-diff="EASY">EASY</button>
+          <button class="diff" data-diff="NORMAL">NORMAL</button>
+          <button class="diff" data-diff="HARD">HARD</button>
+          <button class="diff" data-diff="SUPER HARD">SUPER HARD</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="wordle-screen" class="overlay hidden">
+      <div class="panel small">
+        <h2>Wordle Second Chance</h2>
+        <p class="muted">Type a 5-letter word, ENTER to submit, BACKSPACE to erase</p>
+        <div id="wordle-grid"></div>
+        <div id="wordle-keyboard"></div>
+        <button id="wordle-exit" class="muted">Give up</button>
+      </div>
+    </div>
+
+    <footer>
+      <small>Local web UI version</small>
+    </footer>
+  </div>
+
+  <script src="web_ui_app.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+*{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+body{margin:0;background:linear-gradient(#f5f7fa,#e6f0f8);color:#0b1320}
+header{padding:18px 24px;background:rgba(0,0,0,0.06);display:flex;align-items:center;justify-content:space-between}
+header h1{margin:0;font-size:28px}
+#status{display:flex;gap:16px;align-items:center}
+#message{font-weight:700;color:#2a9d8f}
+main{display:flex;gap:20px;padding:24px}
+#left{width:360px}
+#right{flex:1;display:flex;flex-direction:column;align-items:center;gap:12px}
+#word-area{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.tile{width:58px;height:78px;border-radius:8px;background:#fff;border:3px solid #222;display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:700;transition:transform 240ms ease}
+.tile.hidden{background:#f3f4f6;border:3px solid #cfcfcf;color:transparent}
+#wrong-letters{color:#d45b5b;margin-top:8px}
+#keyboard{display:flex;flex-direction:column;gap:8px;padding:16px;align-items:center}
+.key-row{display:flex;gap:8px}
+.key{width:50px;height:50px;border-radius:8px;background:#efefef;border:2px solid #bdbdbd;display:flex;align-items:center;justify-content:center;font-weight:700;cursor:pointer;user-select:none}
+.key.disabled{background:#6b6b6b;color:#fff;cursor:default}
+.overlay{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+.panel{background:#fff;padding:20px;border-radius:12px;box-shadow:0 8px 24px rgba(12,22,40,0.12);min-width:320px}
+.panel.small{width:640px}
+.hidden{display:none}
+#wordle-grid{display:grid;grid-template-columns:repeat(5,60px);grid-auto-rows:60px;gap:10px;justify-content:center;margin:10px 0}
+.wtile{width:60px;height:60px;border-radius:6px;background:#fff;border:2px solid #222;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800}
+.wtile.gray{background:#3a3a3c;color:#fff;border:none}
+.wtile.yellow{background:#b59f3b;color:#fff;border:none}
+.wtile.green{background:#538d4e;color:#fff;border:none}
+#wordle-keyboard{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.kb-row{display:flex;gap:8px;justify-content:center}
+.kb-key{width:44px;height:44px;border-radius:6px;background:#efefef;border:2px solid #222;display:flex;align-items:center;justify-content:center;font-weight:800;cursor:pointer}
+.kb-key.gray{background:#3a3a3c;color:#fff}
+.kb-key.yellow{background:#b59f3b;color:#fff}
+.kb-key.green{background:#538d4e;color:#fff}
+button.diff{padding:12px 18px;border-radius:10px;border:none;background:#e9eef8;cursor:pointer;font-weight:700}
+button#wordle-exit{margin-top:10px;border:none;background:transparent;color:#666;cursor:pointer}
+footer{padding:12px;text-align:center;color:#6b7280}
+@media (max-width:800px){main{flex-direction:column}#left{width:100%;order:2}#right{order:1}}
